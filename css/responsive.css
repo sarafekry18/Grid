@@ -1,0 +1,415 @@
+@media screen and (max-width: 768px) {
+
+  .parent {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(18, auto);
+    gap: 0;
+  }
+
+  .chemical-labs {
+    grid-column-start: 1;
+    grid-column-end: 5;
+    grid-row-start: 1;
+    grid-row-end: 2;
+  }
+
+  .chemical-labs h1 {
+    width: 100%;
+  }
+
+  .chemical-labs {
+    padding: 50px 0 50px;
+  }
+
+  /**************************************************/
+
+  .phone {
+    grid-column-start: 1;
+    grid-column-end: 5;
+    grid-row-start: 2;
+    grid-row-end: 3;
+  }
+
+  .div {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .phone-content {
+    width: 80%;
+  }
+
+  .phone-image {
+    width: 50%;
+    align-self: center;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  .key-board {
+    grid-column-start: 1;
+    grid-column-end: 5;
+    grid-row-start: 3;
+    grid-row-end: 4;
+  }
+
+  .games {
+    grid-column-start: 1;
+    grid-column-end: 5;
+    grid-row-start: 4;
+    grid-row-end: 5;
+  }
+
+  .div-games {
+    padding: 50px 0 50px;
+  }
+
+  /***************************************************/
+  .play-station {
+    grid-column-start: 1;
+    grid-column-end: 5;
+    grid-row-start: 5;
+    grid-row-end: 6;
+    display: flex;
+    flex-direction: column;
+
+  }
+
+  .div-play-station {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+  }
+
+  .station-img {
+    width: 100%;
+    margin-top: 20px;
+    width: 250%;
+    left: -362%;
+  }
+
+  .station-img img {
+    width: 200%;
+  }
+
+  .ddiv {
+
+    width: 85%;
+    margin-bottom: 60px;
+  }
+
+  .station-content {
+    width: 200%;
+
+
+
+  }
+
+  .left-sec {
+    width: 100%;
+  }
+
+  .right-sec {
+    width: 100%;
+  }
+
+  .grey-text-playstation {
+    margin-top: 0;
+
+  }
+
+  /****************************************************/
+  .cloud {
+    grid-column-start: 1;
+    grid-column-end: 5;
+    grid-row-start: 8;
+    grid-row-end: 9;
+  }
+
+  /****************************************************/
+  .twitter {
+    grid-column-start: 1;
+    grid-column-end: 5;
+    grid-row-start: 6;
+    grid-row-end: 7;
+  }
+
+  .div-twitter {
+    width: 230px;
+    height: 230px;
+  }
+
+  /*****************************************************/
+  .better-experience {
+    grid-column-start: 1;
+    grid-column-end: 5;
+    grid-row-start: 7;
+    grid-row-end: 8;
+  }
+
+  /*****************************************************/
+  .ipad-image {
+    width: 50%;
+    left: -8%;
+    top: -40%;
+  }
+
+
+  .ipad {
+    grid-column-start: 1;
+    grid-column-end: 5;
+    grid-row-start: 7;
+    grid-row-end: 8;
+    background-size: 50%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-self: space-between;
+    gap: 80px;
+  }
+
+  .ipad-content {
+    width: 50%;
+
+  }
+
+  /*****************************************************/
+
+  .old-tv {
+    grid-column-start: 1;
+    grid-column-end: 5;
+    grid-row-start: 10;
+    grid-row-end: 11;
+    text-align: center;
+  }
+
+  .div-tv {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 50px;
+
+  }
+
+  .test-left {
+    width: 90%;
+  }
+
+  .tv-content {
+    width: 166%;
+  }
+
+  .tv-content h3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+
+
+}
+
+  @media screen and (max-width: 992) {
+
+    .parent {
+      display: grid;
+
+      grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+      grid-template-columns: 1fr 1fr;
+
+      gap: 0px;
+      height: 100%;
+
+    }
+
+    .chemical-labs {
+
+      background-color: #FDD59E;
+      grid-row-start: 1;
+      grid-column-start: 1;
+
+      grid-row-end: 3;
+      grid-column-end: 3;
+
+    }
+
+    .phone {
+
+
+      grid-row-start: 3;
+      grid-column-start: 1;
+
+      grid-row-end: 6;
+      grid-column-end: 3;
+
+    }
+
+    .key-board {
+
+
+      grid-row-start: 6;
+      grid-column-start: 1;
+
+      grid-row-end: 8;
+      grid-column-end: 2;
+
+    }
+
+    .games {
+
+      grid-row-start: 6;
+      grid-column-start: 2;
+
+      grid-row-end: 8;
+      grid-column-end: 3;
+
+    }
+
+    .cloud {
+
+      background-color: #DB7A55;
+      grid-row-start: 8;
+      grid-column-start: 1;
+
+      grid-row-end: 11;
+      grid-column-end: 3;
+
+    }
+
+    .twitter {
+
+      background-color: #858DD9;
+      grid-row-start: 11;
+      grid-column-start: 2;
+
+      grid-row-end: 17;
+      grid-column-end: 3;
+
+    }
+
+    .better-experience {
+
+      background-color: #97FBDA;
+      grid-row-start: 11;
+      grid-column-start: 1;
+
+      grid-row-end: 14;
+      grid-column-end: 2;
+
+    }
+
+    .ipad {
+
+      background-color: #9FD99B;
+      grid-row-start: 14;
+      grid-column-start: 1;
+
+      grid-row-end: 17;
+      grid-column-end: 2;
+
+    }
+
+    .old-tv {
+
+      background-color: #5CC59B;
+      grid-row-start: 17;
+      grid-column-start: 1;
+
+      grid-row-end: 18;
+      grid-column-end: 3;
+
+    }
+
+
+
+
+
+    .parent {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: repeat(18, 1fr);
+      gap: 0;
+      width: 100%;
+    }
+
+    */ f .chemical-labs {
+      grid-column: 1 / 3;
+      grid-row: 1 / 3;
+      background: #f2f2f2;
+    }
+
+
+    .phone {
+      grid-column: 1 / 3;
+      grid-row: 3 / 5;
+      background: #e6e6e6;
+    }
+
+
+    .key-board {
+      grid-column: 1 / 2;
+      grid-row: 5 / 7;
+      background: #d9d9d9;
+    }
+
+
+    .games {
+      grid-column: 2 / 3;
+      grid-row: 5 / 7;
+      background: #ccc;
+    }
+
+
+    .twitter {
+      grid-column: 1 / 2;
+      grid-row: 7 / 8;
+      background: #bfbfbf;
+    }
+
+    .better-experience {
+      grid-column: 1 / 2;
+      grid-row: 8 / 9;
+      background: #b3b3b3;
+    }
+
+    .cloud {
+      grid-column: 2 / 3;
+      grid-row: 7 / 9;
+      background: #a6a6a6;
+    }
+
+
+    .ipad {
+      grid-column: 1 / 3;
+      grid-row: 9 / 11;
+      background: #999;
+    }
+
+
+    .old-tv {
+      grid-column: 1 / 3;
+      grid-row: 11 / 13;
+      background: #8c8c8c;
+    }
+
+  }
